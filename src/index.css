@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal: #073b3f;
+  --color-deep: #052c2f;
+  --color-sand: #f6e7d0;
+  --color-coral: #ff9e7a;
+  --color-aqua: #7fd6c8;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+}
+
+body { @apply bg-teal font-sans text-sand; overflow-x: clip; }
+h1, h2, h3 { @apply font-display font-extrabold tracking-tight; }
