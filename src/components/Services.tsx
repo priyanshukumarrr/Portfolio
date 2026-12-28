@@ -6,7 +6,7 @@ export default function Services() {
       <h2 className="mb-8 mt-28 text-5xl md:text-6xl">What I can build</h2>
       <div className="grid gap-4 md:grid-cols-3">
         {services.map((s) => (
-          <div key={s.title} className="flex min-h-64 flex-col justify-end gap-3 rounded-3xl bg-deep p-7 transition hover:-translate-y-2 hover:bg-aqua hover:text-deep">
+          <div key={s.title} className="flex min-h-64 flex-col justify-end gap-3 rounded-3xl bg-deep p-7 transition hover:-translate-y-2 hover:bg-aqua hover:text-deep active:bg-aqua active:text-deep">
             <h3 className="text-3xl">{s.title}</h3>
             <p>{s.text}</p>
           </div>

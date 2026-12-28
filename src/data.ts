@@ -7,7 +7,7 @@ export type Project = { title: string; text: string; color: string; image: strin
 // Put screenshots in the public folder, then add: image: "/pixelio.png"
 export const projects: Project[] = [
   { title: "Pixelio", text: "An AI thumbnail generator that helps creators make thumbnails.", color: "bg-coral", image: "/homepage.png", link: "https://pixelio-ai.vercel.app/" },
-  { title: "Fitness app", text: "An exercise app built around finding and following workouts.", color: "bg-aqua", image: "/generatepage.png" },
+  { title: "Fitness app", text: "An exercise app built around finding and following workouts.", color: "bg-aqua", image: "/fitness.png" },
   { title: "Your project", text: "This spot is open. Tell me what you want to build.", color: "bg-sand", image: "/loginpage.png" },
 ];
 

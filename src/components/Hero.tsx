@@ -28,8 +28,8 @@ export default function Hero() {
         <p className="relative my-6 max-w-md">I’m Priyanshu, a frontend developer building fast, mobile-friendly sites for businesses, creators and startups.</p>
         <div className="flex items-center gap-3">
         <a href="#work" className="relative w-fit rounded-full bg-coral px-6 py-3 font-semibold text-deep">See my work</a>
-        <a href="#work" className="relative w-fit rounded-full bg-coral px-6 py-3 font-semibold text-deep">LinkedIn</a>
-        <a href="#work" className="relative w-fit rounded-full bg-coral px-6 py-3 font-semibold text-deep">Github</a>
+        <a href="https://www.linkedin.com/in/priyanshu-kumar-2381b9301/" target="blank" className="relative w-fit rounded-full bg-coral px-6 py-3 font-semibold text-deep">LinkedIn</a>
+        <a href="https://github.com/priyanshukumarrr" target="blank" className="relative w-fit rounded-full bg-coral px-6 py-3 font-semibold text-deep">Github</a>
         </div>
       </div>
     </header>
